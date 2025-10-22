@@ -1,0 +1,74 @@
+body {
+      font-family: 'Inter', sans-serif;    
+      scroll-behavior: smooth;
+    }
+
+    /* Background Images */
+    .bg-hero {
+      background-image: url('https://images.unsplash.com/photo-1513696851447-175a8a383d5c');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .bg-about {
+      background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .bg-testimonials {
+      background-image: url('https://images.unsplash.com/photo-1581578739908-1f35ed4d98b6');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .bg-contact {
+      background-image: url('https://images.unsplash.com/photo-1600585154526-990dced4db0d');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .bg-booking {
+      background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    /* Page Load Animation */
+    body {
+      animation: fadeIn 1s ease-in;
+    }
+    @keyframes fadeIn {
+      0% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    /* Section Animation */
+    section {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    /* Before/After Image Animation */
+    .before-after-container {
+      position: relative;
+      overflow: hidden;
+    }
+    .before-after-container img {
+      transition: opacity 0.5s ease;
+    }
+    .before-after-container .after-img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      opacity: 0;
+    }
+    .before-after-container:hover .before-img {
+      opacity: 0;
+    }
+    .before-after-container:hover .after-img {
+      opacity: 1;
+    }

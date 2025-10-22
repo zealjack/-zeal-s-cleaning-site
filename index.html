@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ZealPro Cleaners: Bringing spotless energy to your space with professional cleaning services for apartments, carpets, clothes, and shoes in Nairobi.">
+  <meta name="keywords" content="ZealPro Cleaners, cleaning services Nairobi, apartment cleaning Nairobi, carpet cleaning Nairobi, shoe cleaning Nairobi, laundry services Nairobi, dusty rooms, sofa cleaning, bed cleaning">
+  <title>ZealPro Cleaners - Bringing Spotless Energy to Your Space in Nairobi</title>
+      <link rel="stylesheet" href="style.CSS">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+
+  </script>
+  <!-- Tawk.to Live Chat (Replace with your Tawk.to ID) -->
+  <script src="https://embed.tawk.to/[Your-Tawk-ID]/default"></script>
+</head>
+<body>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;    
+      scroll-behavior: smooth;
+    }
+
+    /* Background Images */
+    .bg-hero {
+      background-image: url('https://images.unsplash.com/photo-1513696851447-175a8a383d5c');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .bg-about {
+      background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .bg-testimonials {
+      background-image: url('https://images.unsplash.com/photo-1581578739908-1f35ed4d98b6');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .bg-contact {
+      background-image: url('https://images.unsplash.com/photo-1600585154526-990dced4db0d');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .bg-booking {
+      background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    /* Page Load Animation */
+    body {
+      animation: fadeIn 1s ease-in;
+    }
+    @keyframes fadeIn {
+      0% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    /* Section Animation */
+    section {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    /* Before/After Image Animation */
+    .before-after-container {
+      position: relative;
+      overflow: hidden;
+    }
+    .before-after-container img {
+      transition: opacity 0.5s ease;
+    }
+    .before-after-container .after-img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      opacity: 0;
+    }
+    .before-after-container:hover .before-img {
+      opacity: 0;
+    }
+    .before-after-container:hover .after-img {
+      opacity: 1;
+    }
+  </style>
+  <!-- Navbar -->
+  <nav class="bg-blue-900 text-white py-4 sticky top-0 z-50 shadow-md">
+    <div class="container mx-auto flex justify-between items-center px-4">
+      <a href="#home" class="text-2xl font-bold">ZealPro Cleaners</a>
+      <div class="space-x-4 flex items-center">
+        <a href="#home" class="hover:underline">Home</a>
+        <a href="#about" class="hover:underline">About</a>
+        <a href="#services" class="hover:underline">Services</a>
+        <a href="#home#testimonials" class="hover:underline">Testimonials</a>
+        <a href="#contact" class="hover:underline">Contact</a>
+        <a href="#booking" class="bg-yellow-500 text-black px-4 py-2 rounded-full hover:bg-yellow-600">Book Now</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="main-content" class="flex-grow">
+    <!-- Home Section -->
+    <section id="home" class="bg-hero text-white py-20 relative">
+      <div class="absolute inset-0 bg-black opacity-50"></div>
+      <div class="container mx-auto text-center px-4 relative z-10">
+        <h1 class="text-4xl md:text-6xl font-bold mb-4">ZealPro Cleaners: Bringing Spotless Energy to Your Space</h1>
+        <p class="text-lg mb-6">Transform your home, carpets, clothes, and shoes with our professional cleaning services in Nairobi!</p>
+        <a href="#booking" class="bg-yellow-500 text-black px-6 py-3 rounded-full font-semibold hover:bg-yellow-600">Book Now</a>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-white">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">Our Services: Transforming Dirty to Clean</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Apartment Cleaning -->
+          <div class="bg-white p-6 rounded-lg shadow-md">
+            <h3 class="text-xl font-semibold mb-4">Apartment Cleaning</h3>
+            <p class="text-gray-600 mb-4">From dusty rooms to sparkling spaces, we clean every corner of your home.</p>
+            <div class="grid grid-cols-2 gap-2">
+              <div class="before-after-container">
+                <img src="images/IMG_20250716_193223.jpg" alt="Dusty Room" class="w-full h-24 object-cover rounded-lg before-img">
+                <img src="images/IMG_20250716_193158.jpg" alt="Clean Room" class="w-full h-24 object-cover rounded-lg after-img">
+              </div>
+              <div class="before-after-container">
+                <img src="" alt="Dusty Sofa" class="w-full h-24 object-cover rounded-lg before-img">
+                <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba" alt="Clean Sofa" class="w-full h-24 object-cover rounded-lg after-img">
+              </div>
+              <div class="before-after-container">
+                <img src="" alt="Unmade Bed" class="w-full h-24 object-cover rounded-lg before-img">
+                <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d" alt="Clean Bed" class="w-full h-24 object-cover rounded-lg after-img">
+              </div>
+            </div>
+            <p class="text-gray-600 mt-4">From dusty rooms, grimy sofas, and unmade beds to spotless, cozy homes—ZealPro Cleaners brings spotless energy to your space!</p>
+            <a href="#service-apartment-cleaning" onclick="showService('apartment-cleaning')" class="text-blue-600 hover:underline">Learn More</a>
+          </div>
+          <!-- Carpet Cleaning -->
+          <div class="bg-white p-6 rounded-lg shadow-md">
+            <h3 class="text-xl font-semibold mb-4">Carpet Cleaning</h3>
+            <p class="text-gray-600 mb-4">Revive your carpets from stains and dirt to vibrant and fresh.</p>
+            <div class="grid grid-cols-2 gap-2">
+              <div class="before-after-container">
+                <img src="images/IMG_20250716_193045.jpg" alt="Dirty Carpet" class="w-full h-24 object-cover rounded-lg before-img">
+                <img src="images/IMG_20250716_193132.jpg" alt="Clean Carpet" class="w-full h-24 object-cover rounded-lg after-img">
+              </div>
+            </div>
+            <p class="text-gray-600 mt-4">Transform stained, dull carpets into vibrant, odor-free masterpieces with ZealPro Cleaners!</p>
+            <a href="#service-carpet-cleaning" onclick="showService('carpet-cleaning')" class="text-blue-600 hover:underline">Learn More</a>
+          </div>
+          <!-- Laundry Services -->
+          <div class="bg-white p-6 rounded-lg shadow-md">
+            <h3 class="text-xl font-semibold mb-4">Laundry Services</h3>
+            <p class="text-gray-600 mb-4">From soiled clothes to fresh, neatly folded garments.</p>
+            <div class="grid grid-cols-2 gap-2">
+              <div class="before-after-container">
+                <img src="images/IMG_20250716_193348.jpg" alt="Dirty Clothes" class="w-full h-24 object-cover rounded-lg before-img">
+                <img src="https://images.unsplash.com/photo-1582738411706-bfc8e691d1c2" alt="Clean Clothes" class="w-full h-24 object-cover rounded-lg after-img">
+              </div>
+            </div>
+            <p class="text-gray-600 mt-4">Turn your dirty laundry into crisp, clean clothes with ZealPro Cleaners’ eco-friendly wash, dry, and fold service!</p>
+            <a href="#service-laundry-services" onclick="showService('laundry-services')" class="text-blue-600 hover:underline">Learn More</a>
+          </div>
+          <!-- Shoe Cleaning -->
+          <div class="bg-white p-6 rounded-lg shadow-md">
+            <h3 class="text-xl font-semibold mb-4">Shoe Cleaning</h3>
+            <p class="text-gray-600 mb-4">From scuffed, dirty shoes to like-new sneakers and leather.</p>
+            <div class="grid grid-cols-2 gap-2">
+              <div class="before-after-container">
+                <img src="images/IMG_20250716_192844.jpg" alt="Dirty Shoes" class="w-full h-24 object-cover rounded-lg before-img">
+                <img src="images/IMG_20250716_192921.jpg" alt="Clean Shoes" class="w-full h-24 object-cover rounded-lg after-img">
+              </div>
+            </div>
+            <p class="text-gray-600 mt-4">Restore your worn, dirty shoes to sparkling, like-new condition with ZealPro Cleaners!</p>
+            <a href="#service-shoe-cleaning" onclick="showService('shoe-cleaning')" class="text-blue-600 hover:underline">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Calculator -->
+    <section id="pricing" class="py-16 bg-gray-200">
+      <div class="container mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-8">Get an Instant Quote</h2>
+        <div class="p-6 bg-white rounded-lg shadow-md max-w-md mx-auto">
+          <h3 class="text-2xl font-semibold mb-4">Pricing Calculator</h3>
+          <select id="service-select" class="w-full p-3 mb-4 border rounded">
+            <option value="apartment">Apartment Cleaning</option>
+            <option value="carpet">Carpet Cleaning</option>
+            <option value="laundry">Laundry Services</option>
+            <option value="shoe">Shoe Cleaning</option>
+          </select>
+          <input id="size-input" type="number" placeholder="Square Footage or Items" class="w-full p-3 mb-4 border rounded" value="1000">
+          <button onclick="calculatePrice()" class="bg-blue-900 text-white px-6 py-3 rounded-full hover:bg-blue-700">Calculate</button>
+          <p id="quote-result" class="mt-4"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Snippet -->
+    <section id="testimonials" class="py-16 bg-testimonials relative">
+      <div class="absolute inset-0 bg-black opacity-30"></div>
+      <div class="container mx-auto px-4 relative z-10">
+        <h2 class="text-3xl font-bold text-center mb-8 text-white">What Our Customers Say</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-white p-6 rounded-lg shadow-md">
+            <p class="text-gray-600 mb-4">"Transformed my dusty apartment into a spotless home!"</p>
+            <p class="font-semibold">Jane D.</p>
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Clean Home" class="w-full h-24 object-cover rounded-lg mt-4">
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-md">
+            <p class="text-gray-600 mb-4">"My stained carpets look brand new!"</p>
+            <p class="font-semibold">John S.</p>
+            <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f" alt="Clean Carpet" class="w-full h-24 object-cover rounded-lg mt-4">
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-md">
+            <p class="text-gray-600 mb-4">"My sneakers went from grimy to gleaming!"</p>
+            <p class="font-semibold">Sarah M.</p>
+            <img src="https://images.unsplash.com/photo-1549294413-0a3f3d8f2e6b" alt="Clean Shoes" class="w-full h-24 object-cover rounded-lg mt-4">
+          </div>
+        </div>
+        <div class="text-center mt-8">
+          <a href="#full-testimonials" class="text-white hover:underline">See More Reviews</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-about relative">
+      <div class="absolute inset-0 bg-black opacity-30"></div>
+      <div class="container mx-auto px-4 relative z-10">
+        <h1 class="text-4xl font-bold text-center mb-8 text-white">About ZealPro Cleaners</h1>
+        <p class="text-lg text-white mb-6 text-center">
+          ZealPro Cleaners: Bringing spotless energy to your space with eco-friendly products and expert techniques in Nairobi.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="bg-white p-6 rounded-lg shadow-md">
+            <h2 class="text-2xl font-semibold mb-4">Our Mission</h2>
+            <p class="text-gray-600">To turn dusty, grimy homes into spotless sanctuaries with professional care.</p>
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Clean Home" class="w-full h-24 object-cover rounded-lg mt-4">
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-md">
+            <h2 class="text-2xl font-semibold mb-4">Our Team</h2>
+            <p class="text-gray-600">Certified professionals dedicated to bringing spotless energy to your space.</p>
+            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba" alt="Cleaning Team" class="w-full h-24 object-cover rounded-lg mt-4">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Testimonials Section -->
+    <section id="full-testimonials" class="py-16 bg-testimonials relative">
+      <div class="absolute inset-0 bg-black opacity-30"></div>
+      <div class="container mx-auto px-4 relative z-10">
+        <h1 class="text-4xl font-bold text-center mb-8 text-white">Customer Testimonials</h1>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-white p-6 rounded-lg shadow-md">
+            <p class="text-gray-600 mb-4">"Transformed my dusty apartment into a spotless home!"</p>
+            <p class="font-semibold">Jane D.</p>
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Clean Home" class="w-full h-24 object-cover rounded-lg mt-4">
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-md">
+            <p class="text-gray-600 mb-4">"My stained carpets look brand new!"</p>
+            <p class="font-semibold">John S.</p>
+            <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f" alt="Clean Carpet" class="w-full h-24 object-cover rounded-lg mt-4">
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-md">
+            <p class="text-gray-600 mb-4">"My sneakers went from grimy to gleaming!"</p>
+            <p class="font-semibold">Sarah M.</p>
+            <img src="https://images.unsplash.com/photo-1549294413-0a3f3d8f2e6b" alt="Clean Shoes" class="w-full h-24 object-cover rounded-lg mt-4">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-contact relative">
+      <div class="absolute inset-0 bg-black opacity-30"></div>
+      <div class="container mx-auto px-4 relative z-10">
+        <h1 class="text-4xl font-bold text-center mb-8 text-white">Contact Us</h1>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="bg-white p-6 rounded-lg shadow-md">
+            <h2 class="text-2xl font-semibold mb-4">Get in Touch</h2>
+            <form id="contact-form" onsubmit="handleContactSubmit(event)">
+              <input type="text" id="contact-name" placeholder="Name" class="w-full p-3 mb-4 border rounded" required>
+              <input type="email" id="contact-email" placeholder="Email" class="w-full p-3 mb-4 border rounded" required>
+              <textarea id="contact-message" placeholder="Message" class="w-full p-3 mb-4 border rounded" required></textarea>
+              <button type="submit" class="bg-blue-900 text-white px-6 py-3 rounded-full hover:bg-blue-700">Send Message</button>
+            </form>
+          </div>
+          <div>
+            <h2 class="text-2xl font-semibold mb-4 text-white">Our Location</h2>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=[Your-Google-Maps-Embed-URL]"
+              width="100%"
+              height="300"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+            ></iframe>
+            <p class="mt-4 text-white">Kinoo, Nairobi, Nairobi County, 00100</p>
+            <p class="text-white">
+              Phone: <a href="tel:+254702525643" class="underline hover:text-yellow-500">+254702525643</a> (Call or <a href="https://wa.me/+254702525643" class="underline hover:text-yellow-500">WhatsApp</a>)
+            </p>
+            <p class="text-white">
+              Email: <a href="mailto:jacksonmuuo559@gmail.com" class="underline hover:text-yellow-500">jacksonmuuo559@gmail.com</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="py-16 bg-booking relative">
+      <div class="absolute inset-0 bg-black opacity-30"></div>
+      <div class="container mx-auto px-4 relative z-10">
+        <h1 class="text-4xl font-bold text-center mb-8 text-white">Book a Service</h1>
+        <div class="bg-white p-6 rounded-lg shadow-md max-w-md mx-auto">
+          <p class="text-center text-gray-600 mb-4">Select a date for your cleaning:</p>
+          <input type="date" id="booking-date" class="w-full p-3 mb-4 border rounded">
+          <button onclick="bookSlot()" class="bg-blue-900 text-white px-6 py-3 rounded-full hover:bg-blue-700">Book Slot</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Detail Sections (Hidden by Default) -->
+    <section id="service-apartment-cleaning" class="py-16 bg-gray-100 hidden">
+      <div class="container mx-auto px-4">
+        <h1 class="text-4xl font-bold text-center mb-8">Apartment Cleaning</h1>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+          <div class="before-after-container">
+            <img src="https://images.unsplash.com/photo-1618221710640-c0eaaa2adb49" alt="Dusty Room" class="w-full h-48 object-cover rounded-lg before-img">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Clean Room" class="w-full h-48 object-cover rounded-lg after-img">
+          </div>
+          <div class="before-after-container">
+            <img src="https://images.unsplash.com/photo-1595433707802-6b2626ef1c91" alt="Dusty Sofa" class="w-full h-48 object-cover rounded-lg before-img">
+            <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba" alt="Clean Sofa" class="w-full h-48 object-cover rounded-lg after-img">
+          </div>
+          <div class="before-after-container">
+            <img src="https://images.unsplash.com/photo-1611262588024-d12430b98920" alt="Unmade Bed" class="w-full h-48 object-cover rounded-lg before-img">
+            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d" alt="Clean Bed" class="w-full h-48 object-cover rounded-lg after-img">
+          </div>
+        </div>
+        <p class="text-lg text-gray-600 mb-6">From dusty rooms, grimy sofas, and unmade beds to spotless, cozy homes—ZealPro Cleaners brings spotless energy to your space with deep cleaning, move-in/move-out, and recurring services.</p>
+        <a href="#booking" class="bg-yellow-500 text-black px-6 py-3 rounded-full font-semibold hover:bg-yellow-600">Book Now</a>
+      </div>
+    </section>
+    <section id="service-carpet-cleaning" class="py-16 bg-gray-100 hidden">
+      <div class="container mx-auto px-4">
+        <h1 class="text-4xl font-bold text-center mb-8">Carpet Cleaning</h1>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <div class="before-after-container">
+            <img src="https://images.unsplash.com/photo-1615529182904-7c4b5919b1c6" alt="Dirty Carpet" class="w-full h-48 object-cover rounded-lg before-img">
+            <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f" alt="Clean Carpet" class="w-full h-48 object-cover rounded-lg after-img">
+          </div>
+        </div>
+        <p class="text-lg text-gray-600 mb-6">Transform stained, dull carpets into vibrant, odor-free masterpieces with ZealPro Cleaners’ professional carpet cleaning.</p>
+        <a href="#booking" class="bg-yellow-500 text-black px-6 py-3 rounded-full font-semibold hover:bg-yellow-600">Book Now</a>
+      </div>
+    </section>
+    <section id="service-laundry-services" class="py-16 bg-gray-100 hidden">
+      <div class="container mx-auto px-4">
+        <h1 class="text-4xl font-bold text-center mb-8">Laundry Services</h1>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <div class="before-after-container">
+            <img src="https://images.unsplash.com/photo-1600585153490-11b7b2f941df" alt="Dirty Clothes" class="w-full h-48 object-cover rounded-lg before-img">
+            <img src="https://images.unsplash.com/photo-1582738411706-bfc8e691d1c2" alt="Clean Clothes" class="w-full h-48 object-cover rounded-lg after-img">
+          </div>
+        </div>
+        <p class="text-lg text-gray-600 mb-6">Turn your dirty laundry into crisp, clean clothes with ZealPro Cleaners’ eco-friendly wash, dry, and fold service.</p>
+        <a href="#booking" class="bg-yellow-500 text-black px-6 py-3 rounded-full font-semibold hover:bg-yellow-600">Book Now</a>
+      </div>
+    </section>
+    <section id="service-shoe-cleaning" class="py-16 bg-gray-100 hidden">
+      <div class="container mx-auto px-4">
+        <h1 class="text-4xl font-bold text-center mb-8">Shoe Cleaning</h1>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+          <div class="before-after-container">
+            <img src="https://images.unsplash.com/photo-1595433707802-6b2626ef1c91" alt="Dirty Shoes" class="w-full h-48 object-cover rounded-lg before-img">
+            <img src="https://images.unsplash.com/photo-1549294413-0a3f3d8f2e6b" alt="Clean Shoes" class="w-full h-48 object-cover rounded-lg after-img">
+          </div>
+        </div>
+        <p class="text-lg text-gray-600 mb-6">Restore your worn, dirty shoes to sparkling, like-new condition with ZealPro Cleaners’ premium shoe cleaning.</p>
+        <a href="#booking" class="bg-yellow-500 text-black px-6 py-3 rounded-full font-semibold hover:bg-yellow-600">Book Now</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white py-8">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div>
+          <h3 class="text-lg font-semibold mb-4">ZealPro Cleaners</h3>
+          <p>ZealPro Cleaners: Bringing spotless energy to your space with professional cleaning services in Nairobi.</p>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+          <ul class="space-y-2">
+            <li><a href="#about" class="hover:underline">About Us</a></li>
+            <li><a href="#services" class="hover:underline">Services</a></li>
+            <li><a href="#contact" class="hover:underline">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Contact Us</h3>
+          <p>123 Clean St, Nairobi, Nairobi County, 00100</p>
+          <p>Phone: <a href="tel:+254702525643" class="underline hover:text-yellow-500">+254702525643</a> (Call or <a href="https://wa.me/+254702525643" class="underline hover:text-yellow-500">WhatsApp</a>)</p>
+          <p>Email: <a href="mailto:jacksonmuuo559@gmail.com" class="underline hover:text-yellow-500">jacksonmuuo559@gmail.com</a></p>
+        </div>
+      </div>
+      <p class="text-center mt-8">© 2025 ZealPro Cleaners. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+<!--whatsApp Button-->
+<a href="https://wa.me/+2540702525643" class="w-6 h-6" fill="currentcolor"></a> 
+ <script sr="script.js"></script>
+ <script>
+   // Mock data for services
+    const services = {
+      'apartment-cleaning': {
+        title: 'Apartment Cleaning',
+        description: 'From dusty rooms, grimy sofas, and unmade beds to spotless, cozy homes—ZealPro Cleaners brings spotless energy to your space with deep cleaning, move-in/move-out, and recurring services.',
+        images: [
+          { before: 'https://images.unsplash.com/photo-1618221710640-c0eaaa2adb49', after: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c' },
+          { before: 'https://images.unsplash.com/photo-1595433707802-6b2626ef1c91', after: 'https://images.unsplash.com/photo-1556911220-bff31c812dba' },
+          { before: 'https://images.unsplash.com/photo-1611262588024-d12430b98920', after: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d' },
+        ],
+      },
+      'carpet-cleaning': {
+        title: 'Carpet Cleaning',
+        description: 'Transform stained, dull carpets into vibrant, odor-free masterpieces with ZealPro Cleaners’ professional carpet cleaning.',
+        images: [
+          { before: 'https://images.unsplash.com/photo-1615529182904-7c4b5919b1c6', after: 'https://images.unsplash.com/photo-1571902943202-507ec2618e8f' },
+        ],
+      },
+      'laundry-services': {
+        title: 'Laundry Services',
+        description: 'Turn your dirty laundry into crisp, clean clothes with ZealPro Cleaners’ eco-friendly wash, dry, and fold service.',
+        images: [
+          { before: 'https://images.unsplash.com/photo-1600585153490-11b7b2f941df', after: 'https://images.unsplash.com/photo-1582738411706-bfc8e691d1c2' },
+        ],
+      },
+      'shoe-cleaning': {
+        title: 'Shoe Cleaning',
+        description: 'Restore your worn, dirty shoes to sparkling, like-new condition with ZealPro Cleaners’ premium shoe cleaning.',
+        images: [
+          { before: 'https://images.unsplash.com/photo-1595433707802-6b2626ef1c91', after: 'https://images.unsplash.com/photo-1549294413-0a3f3d8f2e6b' },
+        ],
+      },
+    };
+
+    // Show service section
+    function showService(serviceId) {
+      document.querySelectorAll('section[id^="service-"]').forEach(section => {
+        section.classList.add('hidden');
+      });
+      document.getElementById(`service-${serviceId}`).classList.remove('hidden');
+      document.getElementById('main-content').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Pricing calculator
+    function calculatePrice() {
+      const service = document.getElementById('service-select').value;
+      const size = parseFloat(document.getElementById('size-input').value) || 1000;
+      let basePrice = service === 'apartment' ? 100 : service === 'carpet' ? 50 : service === 'laundry' ? 20 : 30;
+      let quote = basePrice * (size / 1000);
+      document.getElementById('quote-result').textContent = `Estimated Price: $${quote.toFixed(2)}`;
+    }
+
+    // Contact form submission
+    function handleContactSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById('contact-name').value;
+      const email = document.getElementById('contact-email').value;
+      const message = document.getElementById('contact-message').value;
+      console.log('Contact Form Submitted:', { name, email, message });
+      alert('Message sent successfully! (Mock submission)');
+      document.getElementById('contact-form').reset();
+    }
+
+    // Booking slot
+    function bookSlot() {
+      const date = document.getElementById('booking-date').value;
+      if (date) {
+        alert(`Booking confirmed for ${date}! (Mock submission)`);
+      } else {
+        alert('Please select a date.');
+      }
+    }
+
+    // Section animation with IntersectionObserver
+    document.addEventListener('DOMContentLoaded', () => {
+      const sections = document.querySelectorAll('section');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, { threshold: 0.1 });
+      sections.forEach(section => observer.observe(section));
+    });
+ </script>
+</body>
+</html>
